@@ -6,10 +6,10 @@ def GuessAge():
 
     while True:
         age = random.randint(15,30)
-        answer = input("Is " + str(age) + " your age? y/n")
+        answer = input(f"Is {age} your age? y/n")
 
         if answer == "y":
-            print(name + " is " + str(age) + " years old.")
+            print(f"{name} is {age} years old")
             break
         else:
             print("Rats")
