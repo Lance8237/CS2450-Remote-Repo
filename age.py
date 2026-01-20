@@ -5,7 +5,7 @@ def GuessAge():
     name = input("What is your name?")   
 
     while True:
-        age = random.randint(15,30)
+        age = random.randint(0,100)
         answer = input(f"Is {age} your age? y/n")
 
         if answer == "y":
