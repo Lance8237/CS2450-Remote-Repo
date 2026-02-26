@@ -1,5 +1,0 @@
-<<<<<<< HEAD
-This is a new file
-=======
-This is a new file example
->>>>>>> 528b73f (new file)
